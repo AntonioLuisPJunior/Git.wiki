@@ -4,11 +4,7 @@
 
 
 
-## Como subir atualizações
-
-
-
-## Como baixar atualizações
+## Como subir atualizações e baixar atualizações
 
 
 ## Como criar Branchs
