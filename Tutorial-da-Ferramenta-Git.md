@@ -1,6 +1,6 @@
 # Tutorial da Ferramenta Git
 ## Como criar um projeto
-
+- Com o projeto criado no github ir na pasta que se deseja subir um projeto e dar os comandos com o git bash: git init git add . git commit -m "first commit" git remote add origin LINK_DO_PROJETO_APOS_CRIADO_NO_SITE git push -u origin master
 
 
 
