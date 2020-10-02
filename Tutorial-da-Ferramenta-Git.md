@@ -9,9 +9,9 @@
         git add .
         git commit -m "mensagem"
         git push
-- Este comando básico, serve para unificar todas as alterações realizadas localmente e envia-las ao repositório.
-- Para baixar os arquivos do repositório utiliza-se o comando:
-        git push
+- Este comando básico, serve para unificar todas as alterações realizadas localmente e envia-las ao repositório do github.
+- Para baixar os arquivos para o repositório local utiliza-se o comando:
+        git pull
 
 
 ## Como criar Branchs
