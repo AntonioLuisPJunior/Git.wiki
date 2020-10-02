@@ -18,7 +18,6 @@
 A criação de branchs pode ser feita dentro do site do GitHub ou dentro na pasta do projeto do seu computador através do git bash. 
 Indo site do git deve-se criar manualmente digitando o nome para a mesma. Por padrão o projeto já se encontra na branch master (também acontece no caso de se dar clone em projetos).
 Através do Git bash dar os comandos:
-* git checkout -b  <nome_branch>
-Esse comando cria se não existir ou muda para a branch se já existir(os arquivos da branch também aparecem)
+* git checkout -b  <nome_branch> Esse comando cria se não existir ou muda para a branch se já existir(os arquivos da branch também aparecem)
 Para apenas alternar entre as branchs usa o comando:
 * git checkout <nome_branch>
